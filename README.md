@@ -13,6 +13,11 @@
 - [Setflow](projects/setflow.md) — 곡과 악보 버전을 정리하고 셋리스트를 구성하는 웹 앱
 - [Vocab](projects/vocab.md) — 플래시카드, 퀴즈, 오답 복습을 제공하는 영어 학습 앱
 
+## 경력과 기술
+
+- [개발 경험](docs/career.md)
+- [기술 경험](docs/skills.md)
+
 ## 관심 분야
 
 - 웹 애플리케이션의 화면과 API 설계
