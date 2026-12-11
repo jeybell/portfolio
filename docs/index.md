@@ -7,6 +7,10 @@ title: 기쁨종 (Jeybell)
 
 웹 앱을 만들고, 개발하면서 고민한 점을 기록합니다.
 
+## 실무 대표 사례
+
+- [MIS 복무정보 집계 조회 성능 개선](projects/sql-query-performance.md) — 이력을 분리하고 집계 결과를 미리 저장해 조회 쿼리 실행 시간을 줄인 사례
+
 ## 프로젝트
 
 - [Setflow](projects/setflow.md) — 곡과 악보 버전을 정리하고 셋리스트를 구성하는 웹 앱
