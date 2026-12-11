@@ -10,8 +10,8 @@
 
 ## 개인 프로젝트
 
-- [Setflow](projects/setflow.md) — 곡과 악보 버전을 정리하고 셋리스트를 구성하는 웹 앱
-- [Vocab](projects/vocab.md) — 플래시카드, 퀴즈, 오답 복습을 제공하는 영어 학습 앱
+- [Setflow](docs/projects/setflow.md) — 곡과 악보 버전을 정리하고 셋리스트를 구성하는 웹 앱
+- [Vocab](docs/projects/vocab.md) — 플래시카드, 퀴즈, 오답 복습을 제공하는 영어 학습 앱
 
 ## 경력
 

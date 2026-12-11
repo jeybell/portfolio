@@ -1,6 +1,9 @@
+---
+---
+
 # Mini RAG Platform
 
-[포트폴리오 홈](../../README.md) · [원본 저장소](https://github.com/jeybell/rag-fullstack-study)
+[포트폴리오 홈](../index.md) · [원본 저장소](https://github.com/jeybell/rag-fullstack-study)
 
 ## 배경과 문제
 

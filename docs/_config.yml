@@ -1,0 +1,18 @@
+title: "기쁨종 (Jeybell)"
+lang: ko
+theme: jekyll-theme-primer
+url: "https://jeybell.github.io"
+baseurl: "/portfolio"
+repository: jeybell/portfolio
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+exclude:
+  - templates
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
